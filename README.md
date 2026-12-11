@@ -1,6 +1,6 @@
 # Praktik Pertemuan 14 — Aplikasi KRS dengan Pipeline CI
 
-![CI](https://github.com/<akun>/<repo>/actions/workflows/ci.yml/badge.svg)
+![CI](https://github.com/gedcodes/ci-krs-231011401028/actions/workflows/ci.yml/badge.svg)
 
 API sederhana untuk latihan integration, regression, smoke, dan API testing (pertemuan 10),
 ditambah halaman web KRS untuk latihan otomasi UI dengan Playwright (pertemuan 11).
